@@ -272,12 +272,13 @@ p {
   max-width: 58rem;
 }
 
-.section-block > p + p,
-.section-block > p + ol,
-.section-block > p + ul,
-.section-block > h2 + p,
-.section-block > h2 + ul,
-.section-block > h2 + ol {
+.section-content > p + p,
+.section-content > p + ol,
+.section-content > p + ul,
+.section-content > ol + p,
+.section-content > ul + p,
+.section-content > details + details,
+.section-block > h2 + .section-content {
   margin-top: 1.1rem;
 }
 
@@ -533,26 +534,13 @@ footer p {
     margin-top: 1.4rem;
   }
 
-  .section-block > p,
-  .section-block > ul,
-  .section-block > ol,
-  .section-block > details {
+  .section-content {
     grid-column: 2;
-  }
-
-  .section-block > :nth-child(3) {
     grid-row: 1 / span 2;
-    align-self: start;
   }
 
-  .section-block > h2 + p,
-  .section-block > h2 + ul,
-  .section-block > h2 + ol {
+  .section-block > h2 + .section-content {
     margin-top: 0;
-  }
-
-  .section-block > p + p {
-    margin-top: 1rem;
   }
 }
 
