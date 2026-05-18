@@ -1,0 +1,156 @@
+---
+import '../styles/global.css';
+
+const siteName = 'Postes Libres';
+const pageUrl = 'https://posteslibres.com/manifiesto/';
+const title = 'Manifiesto de Postes Libres | Cuidar el espacio común';
+const description = 'Manifiesto completo de Postes Libres: una defensa cívica del mobiliario urbano, la limpieza visual y la participación responsable sin confrontar ni dañar nada.';
+const socialImage = 'https://posteslibres.com/images/postes-libres-cartel.jpg';
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={pageUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="1200" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <a class="brand" href="/">Postes Libres</a>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/#participar">Participar</a></li>
+          <li><a href="/#conducta">Conducta</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido" class="article-main">
+      <article class="article-page">
+        <header class="article-header">
+          <p class="eyebrow">Manifiesto completo</p>
+          <h1>Postes Libres: cuidar lo común sin dañar nada</h1>
+          <p class="intro">
+            Una declaración cívica para defender el mobiliario urbano, reducir la
+            suciedad visual y participar de forma responsable.
+          </p>
+        </header>
+
+        <section class="article-section" aria-labelledby="espacio-comun">
+          <h2 id="espacio-comun">El espacio común no es un soporte gratuito</h2>
+          <p>
+            Los postes, farolas, señales y bancos de una ciudad son de todos. No
+            son espacios gratuitos para la publicidad de empresas, academias,
+            inmobiliarias, eventos, particulares o negocios que deciden ensuciar
+            lo común para beneficio propio.
+          </p>
+          <p>
+            Una ciudad no se define solo por sus plazas, sus calles principales o
+            sus edificios. También se define por sus detalles: una señal legible,
+            una farola cuidada, un banco limpio, un poste sin capas acumuladas de
+            papel, cinta y pegamento.
+          </p>
+        </section>
+
+        <section class="article-section" aria-labelledby="suciedad-visual">
+          <h2 id="suciedad-visual">La suciedad visual también deteriora el barrio</h2>
+          <p>
+            Cada papel pegado con cinta, cada cartel mal arrancado, cada resto de
+            pegamento y cada anuncio repetido contribuye al deterioro visual del
+            barrio.
+          </p>
+          <p>
+            No se trata de perseguir a nadie ni de señalar a personas concretas.
+            Se trata de recordar que comunicar no debería significar ocupar
+            cualquier superficie disponible ni dejar una marca permanente en el
+            mobiliario urbano.
+          </p>
+        </section>
+
+        <section class="article-section" aria-labelledby="gestos">
+          <h2 id="gestos">Pequeños gestos, cuidado real</h2>
+          <p>
+            Creemos que una ciudad cuidada empieza por pequeños gestos. Por eso,
+            cuando encontramos publicidad abusiva colocada sin permiso en
+            mobiliario urbano, la retiramos con cuidado.
+          </p>
+          <p>
+            Retirar con cuidado significa no arrancar con fuerza, no usar
+            productos agresivos, no rascar pintura, no tocar cableado, no
+            manipular señales y no asumir riesgos. Si algo no puede retirarse sin
+            dañar nada, no se retira.
+          </p>
+        </section>
+
+        <section class="article-section" aria-labelledby="participacion">
+          <h2 id="participacion">Participar sin confrontar</h2>
+          <p>
+            Postes Libres no promueve discusiones en la calle, persecuciones,
+            acoso ni exposición pública de personas, comercios o entidades. La
+            participación debe ser tranquila, responsable y respetuosa.
+          </p>
+          <p>
+            Cuidar lo común no exige gritar más fuerte. Exige actuar mejor:
+            observar, retirar solo cuando pueda hacerse sin daño, proponer
+            alternativas limpias y mantener una conversación pública sin
+            convertirla en conflicto personal.
+          </p>
+        </section>
+
+        <section class="article-section article-callout" aria-labelledby="compromiso">
+          <h2 id="compromiso">Nuestro compromiso</h2>
+          <ul>
+            <li>No dañar postes, farolas, señales, bancos, paredes ni cables.</li>
+            <li>No confrontar, perseguir, acosar ni señalar a personas concretas.</li>
+            <li>No publicar datos personales ni imágenes que identifiquen a nadie.</li>
+            <li>No hacer afirmaciones legales categóricas sin verificación.</li>
+            <li>Defender el espacio común con respeto, prudencia y constancia.</li>
+          </ul>
+        </section>
+
+        <section class="article-section article-closing" aria-labelledby="cierre">
+          <h2 id="cierre">Los postes de mi ciudad no son para tu publicidad</h2>
+          <p>
+            Esta frase resume el proyecto: una ciudad no es un catálogo de
+            superficies disponibles. Es un lugar compartido. Y lo compartido se
+            cuida.
+          </p>
+          <a class="button button-primary" href="/">Volver al inicio</a>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>
+        Postes Libres es una iniciativa ciudadana sin ánimo de lucro. Sitio en
+        construcción.
+      </p>
+    </footer>
+  </body>
+</html>

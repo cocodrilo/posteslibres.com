@@ -345,6 +345,15 @@ p {
   margin-top: 1rem;
 }
 
+.text-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  color: var(--color-civic-dark);
+  font-weight: 800;
+}
+
 details {
   max-width: 52rem;
   border-top: 1px solid var(--color-line);
@@ -402,6 +411,61 @@ footer {
 
 footer p {
   font-size: 0.98rem;
+}
+
+.article-main {
+  gap: 0;
+}
+
+.article-page {
+  max-width: 52rem;
+}
+
+.article-header {
+  padding-block: clamp(1.25rem, 5vw, 4rem) clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.article-header h1 {
+  max-width: 13ch;
+}
+
+.article-section {
+  padding-block: clamp(1.5rem, 4vw, 2.5rem);
+  border-top: 1px solid var(--color-line);
+}
+
+.article-section h2 {
+  max-width: 18ch;
+  margin-bottom: 1rem;
+}
+
+.article-section p + p {
+  margin-top: 1rem;
+}
+
+.article-section ul {
+  display: grid;
+  gap: 0.75rem;
+  padding-left: 1.25rem;
+  color: var(--color-ink);
+  font-size: clamp(1rem, 2.2vw, 1.08rem);
+}
+
+.article-callout {
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-left: 0.4rem solid var(--color-civic);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-soft);
+}
+
+.article-closing {
+  border-top: 0.25rem solid var(--color-brick);
+}
+
+.article-closing .button {
+  margin-top: 1.5rem;
 }
 
 @media (min-width: 42rem) {
