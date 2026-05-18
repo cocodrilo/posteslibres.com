@@ -1,0 +1,189 @@
+---
+import '../styles/global.css';
+
+const siteName = 'Postes Libres';
+const pageUrl = 'https://posteslibres.com/kit/';
+const title = 'Kit ciudadano de Postes Libres | Materiales públicos';
+const description = 'Kit ciudadano de Postes Libres: materiales públicos en preparación, criterios de uso y licencias del proyecto.';
+const socialImage = 'https://posteslibres.com/images/postes-libres-cartel.jpg';
+
+const previews = [
+  {
+    src: '/images/postes-libres-cartel.jpg',
+    alt: 'Cartel de Postes Libres con poste y mensaje principal',
+    width: 800,
+    height: 1200,
+  },
+  {
+    src: '/images/postes-libres-cartel-2.jpg',
+    alt: 'Propuesta gráfica provisional de Postes Libres',
+    width: 849,
+    height: 1200,
+  },
+  {
+    src: '/images/postes-libres-cartel-3.jpg',
+    alt: 'Variación gráfica provisional para materiales de Postes Libres',
+    width: 960,
+    height: 1200,
+  },
+  {
+    src: '/images/postes-libres-cartel-4.jpg',
+    alt: 'Diseño provisional para cartel ciudadano de Postes Libres',
+    width: 849,
+    height: 1200,
+  },
+  {
+    src: '/images/postes-libres-cartel-5.jpg',
+    alt: 'Diseño provisional de campaña cívica de Postes Libres',
+    width: 849,
+    height: 1200,
+  },
+  {
+    src: '/images/postes-libres-cartel-6.jpg',
+    alt: 'Imagen provisional para materiales públicos de Postes Libres',
+    width: 849,
+    height: 1200,
+  },
+  {
+    src: '/images/postes-libres-cartel-7.jpg',
+    alt: 'Variación visual provisional de Postes Libres',
+    width: 849,
+    height: 1200,
+  },
+];
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={pageUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:url" content={pageUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="1200" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <a class="brand" href="/">Postes Libres</a>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/participar/">Participar</a></li>
+          <li><a href="/manifiesto/">Manifiesto</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido" class="article-main">
+      <article class="article-page article-page-wide">
+        <header class="article-header">
+          <p class="eyebrow">Materiales públicos</p>
+          <h1>Kit ciudadano</h1>
+          <p class="intro">
+            Un espacio para reunir materiales de Postes Libres: carteles,
+            imágenes, manifiesto y guías de uso responsable.
+          </p>
+        </header>
+
+        <section class="article-section" aria-labelledby="estado">
+          <h2 id="estado">Estado del kit</h2>
+          <p>
+            El kit está en preparación. Las imágenes visibles en esta página son
+            previsualizaciones optimizadas para web, no archivos finales de
+            impresión ni paquetes de descarga definitivos.
+          </p>
+          <p>
+            Cuando los materiales estén cerrados, se publicarán aquí con nombres
+            claros, formatos adecuados y notas de uso.
+          </p>
+        </section>
+
+        <section class="article-section" aria-labelledby="materiales">
+          <h2 id="materiales">Materiales previstos</h2>
+          <ul class="material-list">
+            <li><strong>Cartel simple:</strong> pendiente de versión final.</li>
+            <li><strong>Sticker:</strong> pendiente de diseño final.</li>
+            <li><strong>Texto del manifiesto:</strong> disponible en la página del manifiesto.</li>
+            <li><strong>Imagen para redes:</strong> pendiente de formatos finales.</li>
+            <li><strong>Guía resumida:</strong> pendiente de versión descargable.</li>
+          </ul>
+        </section>
+
+        <section class="article-section" aria-labelledby="previews">
+          <h2 id="previews">Previsualizaciones</h2>
+          <p>
+            Estas piezas ayudan a revisar dirección visual y tono. No sustituyen
+            a los archivos finales del kit.
+          </p>
+          <div class="preview-grid">
+            {
+              previews.map((preview) => (
+                <figure class="preview-card">
+                  <img
+                    src={preview.src}
+                    alt={preview.alt}
+                    width={preview.width}
+                    height={preview.height}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              ))
+            }
+          </div>
+        </section>
+
+        <section class="article-section article-callout" aria-labelledby="licencia">
+          <h2 id="licencia">Licencia</h2>
+          <p>
+            El código del sitio se publica bajo licencia MIT.
+          </p>
+          <p>
+            Los contenidos y materiales de Postes Libres se publican bajo licencia
+            Creative Commons Atribución-NoComercial-CompartirIgual 4.0
+            Internacional (CC BY-NC-SA 4.0), salvo indicación contraria.
+          </p>
+        </section>
+
+        <section class="article-section article-closing" aria-labelledby="uso">
+          <h2 id="uso">Uso responsable</h2>
+          <p>
+            El kit debe ayudar a compartir la iniciativa de forma cívica. No debe
+            usarse para acosar, señalar personas, promover daños o convertir el
+            cuidado del espacio común en confrontación.
+          </p>
+          <a class="button button-primary" href="/">Volver al inicio</a>
+        </section>
+      </article>
+    </main>
+
+    <footer>
+      <p>
+        Postes Libres es una iniciativa ciudadana sin ánimo de lucro. Sitio en
+        construcción.
+      </p>
+    </footer>
+  </body>
+</html>

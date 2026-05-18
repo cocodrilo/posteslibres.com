@@ -5,6 +5,9 @@ node_modules/
 dist/
 .astro/
 
+# Local source artwork
+/images/
+
 # Local environment files and secrets
 .env
 .env.*
