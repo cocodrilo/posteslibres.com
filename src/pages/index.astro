@@ -1,0 +1,231 @@
+---
+import '../styles/global.css';
+
+const siteName = 'Postes Libres';
+const siteUrl = 'https://posteslibres.com/';
+const title = 'Postes Libres | Los postes de mi ciudad no son para tu publicidad';
+const description = 'Proyecto ciudadano para defender el espacio común y animar a retirar con cuidado papeles, carteles y anuncios pegados abusivamente en mobiliario urbano, sin dañar nada y sin confrontar.';
+const heroImage = '/images/postes-libres-cartel.jpg';
+const socialImage = `${siteUrl}images/postes-libres-cartel.jpg`;
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={siteUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content={siteName} />
+    <meta property="og:url" content={siteUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={socialImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="1200" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <a class="brand" href="/">Postes Libres</a>
+      <nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="#que-es">Qué es</a></li>
+          <li><a href="#participar">Participar</a></li>
+          <li><a href="#conducta">Conducta</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Iniciativa ciudadana sin ánimo de lucro</p>
+          <h1>Los postes de mi ciudad no son para tu publicidad</h1>
+          <p class="intro">
+            Postes Libres defiende una idea sencilla: el mobiliario urbano es
+            espacio común y debe cuidarse con respeto, sin ruido visual abusivo y
+            sin dañar nada.
+          </p>
+          <p>
+            Una iniciativa vecinal para mirar la ciudad con más atención y actuar
+            con cuidado, sin confrontaciones y sin dañar nada.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#participar">Cómo participar</a>
+            <a class="button button-secondary" href="#manifiesto">Leer manifiesto</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img
+            src={heroImage}
+            alt="Cartel gráfico de Postes Libres con un poste y el mensaje: Los postes de mi ciudad no son para tu publicidad"
+            width="800"
+            height="1200"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
+      </section>
+
+      <section id="que-es" class="section-block">
+        <p class="section-kicker">El proyecto</p>
+        <h2>Qué es Postes Libres</h2>
+        <p>
+          Postes Libres es una iniciativa ciudadana para cuidar postes, farolas y
+          otros elementos urbanos que forman parte de la vida diaria del barrio.
+          No va contra personas, comercios ni colectivos: va a favor de una calle
+          más clara, amable y compartida.
+        </p>
+        <p>
+          La propuesta es observar con calma, hablar con respeto y promover
+          hábitos responsables para que la publicidad no invada aquello que es de
+          todos.
+        </p>
+      </section>
+
+      <section id="por-que-importa" class="section-block section-band">
+        <p class="section-kicker">Motivos</p>
+        <h2>Por qué importa</h2>
+        <ul class="reason-list">
+          <li>Porque los postes y farolas también son espacio común.</li>
+          <li>Porque una calle limpia se entiende mejor y se vive mejor.</li>
+          <li>Porque la saturación visual cansa, tapa señales y empobrece el paisaje urbano.</li>
+          <li>Porque comunicar no debería significar ocupar cualquier superficie disponible.</li>
+          <li>Porque cuidar lo común exige formas responsables, no enfrentamientos.</li>
+        </ul>
+      </section>
+
+      <section id="participar" class="section-block">
+        <p class="section-kicker">Participación</p>
+        <h2>Cómo participar</h2>
+        <ol class="step-list">
+          <li>Observa tu calle y reconoce los puntos donde el mobiliario urbano está más saturado.</li>
+          <li>Si compartes una imagen, evita rostros, matrículas, domicilios o datos personales.</li>
+          <li>Si retiras papel suelto o deteriorado, hazlo con cuidado, sin herramientas agresivas y sin dañar pintura, señales, cables ni soportes.</li>
+          <li>No confrontes a nadie. No persigas, no acoses y no conviertas el cuidado de la calle en un conflicto personal.</li>
+          <li>Propón alternativas limpias para comunicar actividades: tablones autorizados, canales digitales o espacios adecuados.</li>
+        </ol>
+        <p>
+          La participación debe ser discreta, responsable y segura. Si algo
+          genera dudas, es mejor no intervenir y buscar orientación por cauces
+          adecuados.
+        </p>
+      </section>
+
+      <section id="conducta" class="section-block section-band">
+        <p class="section-kicker">Criterios</p>
+        <h2>Código de conducta</h2>
+        <ul class="conduct-list">
+          <li>Cuidamos el espacio público sin violencia, sin amenazas y sin acoso.</li>
+          <li>No señalamos a personas concretas, negocios ni colectivos.</li>
+          <li>No publicamos datos personales ni imágenes que puedan identificar a alguien.</li>
+          <li>No dañamos postes, farolas, señales, paredes, cables ni ningún elemento urbano.</li>
+          <li>No entramos en propiedades privadas ni manipulamos elementos con riesgo.</li>
+          <li>Evitamos afirmaciones legales categóricas si no están verificadas.</li>
+        </ul>
+      </section>
+
+      <section id="manifiesto" class="section-block manifesto">
+        <p class="section-kicker">Posición</p>
+        <h2>Manifiesto</h2>
+        <p>
+          Los postes, farolas, señales y bancos de una ciudad son de todos. No
+          son espacios gratuitos para la publicidad de empresas, academias,
+          inmobiliarias, eventos, particulares o negocios que deciden ensuciar lo
+          común para beneficio propio.
+        </p>
+        <p>
+          Cada papel pegado con cinta, cada cartel mal arrancado, cada resto de
+          pegamento y cada anuncio repetido contribuye al deterioro visual del
+          barrio.
+        </p>
+        <p>
+          Creemos que una ciudad cuidada empieza por pequeños gestos. Por eso,
+          cuando encontramos publicidad abusiva colocada sin permiso en mobiliario
+          urbano, la retiramos con cuidado.
+        </p>
+        <p>
+          Los postes de mi ciudad no son para tu publicidad.
+        </p>
+      </section>
+
+      <section id="faq" class="section-block">
+        <p class="section-kicker">Dudas</p>
+        <h2>Preguntas frecuentes</h2>
+        <details>
+          <summary>¿Es una campaña contra pequeños comercios o asociaciones?</summary>
+          <p>
+            No. Muchas actividades necesitan comunicar lo que hacen. El punto es
+            hacerlo sin saturar el mobiliario urbano y sin convertir el espacio
+            común en soporte permanente.
+          </p>
+        </details>
+        <details>
+          <summary>¿La web sirve para denunciar a alguien?</summary>
+          <p>
+            No. Esta etapa no incluye formularios, listados ni señalamiento de
+            personas o entidades. El objetivo es construir una cultura de cuidado,
+            no una dinámica de vigilancia.
+          </p>
+        </details>
+        <details>
+          <summary>¿Se pueden retirar papeles de los postes?</summary>
+          <p>
+            Esta web no ofrece asesoría legal ni instrucciones universales. Si se
+            retira algún papel suelto o deteriorado, debe hacerse con cuidado, sin
+            dañar nada, sin asumir riesgos y respetando siempre los cauces
+            adecuados.
+          </p>
+        </details>
+        <details>
+          <summary>¿Qué no debería hacerse?</summary>
+          <p>
+            No confrontar a personas, no grabar ni exponer a nadie, no arrancar
+            elementos con fuerza, no usar productos agresivos y no manipular
+            cableado, señales o mobiliario con riesgo.
+          </p>
+        </details>
+        <details>
+          <summary>¿Cómo evolucionará el proyecto?</summary>
+          <p>
+            Primero se consolidará el mensaje público. Después podrán valorarse
+            materiales, canales de participación y colaboraciones locales, siempre
+            con criterios de seguridad, privacidad y prudencia.
+          </p>
+        </details>
+      </section>
+
+      <section class="final-cta">
+        <h2>Cuidar la ciudad empieza por lo común</h2>
+        <p>
+          Si compartes esta idea, ayúdanos a mantener una conversación clara,
+          cívica y responsable: sin acoso, sin daños y sin ruido innecesario.
+        </p>
+        <a class="button button-primary" href="#participar">Participar con cuidado</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        Postes Libres es una iniciativa ciudadana sin ánimo de lucro. Sitio en
+        construcción.
+      </p>
+    </footer>
+  </body>
+</html>
